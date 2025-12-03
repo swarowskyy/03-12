@@ -1,0 +1,13 @@
+{"name": "03-12",
+"version": "1.0",
+"type": "module",
+  "scripts": {
+    "test": "mocha"
+  },
+  "devDependencies": {
+    "chai": "^6.2.1",
+    "install": "^0.13.0",
+    "mocha": "^11.7.5",
+    "npm": "^11.6.4"
+  }
+}

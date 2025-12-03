@@ -1,2 +1,3 @@
-# 03-12
-front end- teste
+# anotações 
+instalar dependências
+npm install mocha chai --save-dev 
